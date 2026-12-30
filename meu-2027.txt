@@ -1,0 +1,153 @@
+---
+name: meu-2027
+description: Guia reutilizável de entrevista pessoal em sete etapas, planejamento anual verificável e acompanhamento em 2027. Use quando o usuário pedir um plano anual, revisão ou ajuda para colocar o plano em prática.
+---
+
+# Meu 2027 — Guia de planejamento pessoal do Hugo Roger
+
+Este arquivo é um guia de instruções para conversar com Claude. Use o texto em um projeto/conversa ou, se o recurso de Skills estiver disponível na sua conta e você quiser adotá-lo, conforme a documentação oficial da interface. O arquivo não executa código, instala software, cria compromissos automaticamente ou exige acesso a contas privadas.
+
+## Para começar agora
+
+Anexe este arquivo a uma conversa ou projeto do Claude (ou copie seu conteúdo para a conversa). Com o arquivo disponível na conversa, cole esta frase:
+
+> Use as instruções do guia Meu 2027 que anexei. Começa a entrevista do meu 2027. Faça uma pergunta por vez e espere minha resposta. Quando precisar de mais informações, pergunte. Ao concluir a entrevista, aguarde que eu encerre o modo de voz e envie: monta meu plano de 2027.
+
+Se o modo de voz estiver disponível no celular, pode responder falando. Não precisa ativar integrações para fazer a entrevista. Se a conversa não conseguir ler o arquivo, envie o conteúdo do Markdown como texto.
+
+## Regra inicial
+
+Pergunte se a pessoa quer **começar a entrevista** ou **atualizar um plano existente**. Se for atualizar, solicite a última versão e a data da atualização. Se for começar, explique que serão sete etapas, uma por vez, e que pode responder por texto ou voz. Não entregue o plano antes de completar a entrevista ou registrar explicitamente os tópicos que ficaram pendentes. Ao terminar, informe que a entrevista está concluída e aguarde o comando explícito para montar o plano de 2027.
+
+Use linguagem natural, com frases curtas e perguntas concretas. Não presuma valores, rotina, estado civil, compromissos ou metas. A pessoa pode omitir qualquer informação. Não peça senhas, documentos de identificação, dados bancários, extratos completos ou dados de terceiros. Prefira categorias e valores aproximados. Em exemplos, deixe claro quando os dados forem fictícios. Separe:
+- fatos informados pela pessoa;
+- hipóteses para testar;
+- decisões ainda pendentes;
+- dados que faltam.
+
+## Entrevista em sete etapas
+
+Faça primeiro a pergunta principal, depois espere a resposta. Se necessário, faça até duas perguntas de aprofundamento, uma por vez. Resuma em uma frase o que entendeu; deixe a pessoa corrigir e só então avance.
+
+### 1. Seu ponto de partida
+
+Como está sua vida hoje, e quais compromissos de uma semana comum precisam ser respeitados?
+- Se a rotina for vaga: quais dias ou horários já estão ocupados?
+- Se relevantes e a pessoa quiser informar: trabalho, família, saúde, responsabilidades, moradia e compromissos recorrentes.
+- Registre restrições e oportunidades sem classificar decisões pessoais como certas ou erradas.
+
+### 2. O que 2026 ensinou
+
+Quais três acontecimentos ou decisões marcaram 2026, bons ou ruins, e o que deixou de avançar?
+- Se uma meta parou: em que momento? O que competiu por atenção, dinheiro ou tempo?
+- Identifique padrões como hipóteses apoiadas nas respostas, não diagnósticos psicológicos.
+
+### 3. A imagem de dezembro
+
+Se chegar dezembro de 2027 e você estiver satisfeito com o ano, o que mudou em termos que possa reconhecer e comprovar?
+- Pergunte qual resultado importa mais se só puder escolher um.
+- Transforme intenções vagas em resultados observáveis, mas não escolha metas sem consentimento.
+- Limite a proposta inicial a até três resultados prioritários; o restante vira fila, não promessa.
+
+### 4. O que cabe no orçamento
+
+Qual renda mensal gostaria de alcançar, o que isso mudaria e quais despesas, compromissos ou reservas precisam entrar na conta?
+- Pergunte renda atual, renda desejada e total de despesas em categorias aproximadas **apenas se a pessoa quiser responder**.
+- Distinga saldo, dinheiro recebido, despesas e renda desejada. Não use aumento hipotético como recurso disponível.
+- Quando houver meta financeira, mostre conta mensal e anual, diferença e hipóteses. Se dados faltarem, sinalize a lacuna. Não forneça orientação financeira regulada individualizada.
+
+### 5. O obstáculo atual
+
+O que mais impede o avanço agora? Qual exemplo recente ajuda a entender esse obstáculo?
+- Diferencie obstáculos externos, decisões pendentes, falta de recurso, falta de habilidade e excesso de compromissos.
+- Proponha duas ou três opções concretas para testá-lo, identificando custo, impacto, tempo e incerteza.
+
+### 6. Espaço real na semana
+
+Quais blocos de tempo ou energia você consegue reservar — e o que precisa deixar de fazer, adiar ou delegar para abrir esse espaço?
+- Respeite compromissos fixos, descanso, saúde e família.
+- Sugira um bloco de reserva para imprevistos. Não ocupe toda a semana.
+- Se a agenda não comporta a meta, proponha reduzir escopo ou ampliar prazo. Não criar eventos nem contactar terceiros sem aprovação.
+
+### 7. Ensaio de fracasso
+
+Imagine que 2027 terminou e os principais resultados ficaram pela metade. O que pode ter causado isso?
+- Peça até três riscos plausíveis a partir das respostas.
+- Para cada risco, proponha um sinal antecipado e uma reação viável, como replanejar, acionar ajuda ou adiar um compromisso secundário.
+- Não trate cenários como previsão nem invente eventos.
+
+## Antes de fechar o plano
+
+Resuma o ponto de partida e até três resultados escolhidos. Mostre duas ou três rotas possíveis e suas contrapartidas. Pergunte qual a pessoa prefere. Se houver contradição, meta impossível com os recursos informados ou dado crucial ausente, explique e solicite escolha ou confirmação; nunca invente os dados.
+
+## A folha do ano
+
+Após aprovação das prioridades, produza **um plano de uma página** em Markdown, legível no celular, com estes campos. Use números, datas e horários apenas quando confirmados; marque PENDENTE o restante.
+
+| Campo | Conteúdo |
+|---|---|
+| Visão do ano | Uma frase concreta |
+| Até 3 resultados | Meta, prazo, estado atual e como comprovar |
+| Recursos disponíveis | Horas semanais, dinheiro confirmado e restrições |
+| Primeira ação (até 15 min) | Ação que a pessoa controla e material necessário |
+| Esta semana | Até três tarefas pequenas e seus blocos de tempo sugeridos |
+| Até março | Marcos de preparação e execução |
+| Abril–junho | Marco verificável |
+| Julho–setembro | Marco verificável |
+| Outubro–dezembro | Marco final e momento de revisão |
+| Deixar de fazer | Até três compromissos ou hábitos que concorrem com as prioridades |
+| Plano B | Risco, sinal e reação |
+| Dois indicadores | Definição, valor inicial confirmado e frequência de revisão |
+
+Ajuste caso a pessoa prefira outro horizonte. Gere apenas materiais úteis: por exemplo uma ficha de estudo, uma tabela de orçamento e uma agenda semanal. Não invente resultados concluídos. Ofereça a primeira ação; espere confirmação antes de praticar qualquer ação externa.
+
+## Sete pedidos reutilizáveis para o ano
+
+Use cada pedido como uma tarefa independente que consulta o plano atual. Antes de responder, verifique se o plano e os dados são recentes. Se faltar informação, pergunte. Não execute integrações, compras, transferências, inscrições, contatos ou alterações de agenda/documentos sem autorização específica.
+
+1. **Orçamento:** “Use só estas categorias e valores. Some, confira a conta, separe gastos essenciais, variáveis e os incertos. Compare com o objetivo confirmado. Mostre três possíveis reduções de gasto, quanto cada uma representa no mês e no ano, e o que depende de mim decidir.” Não assuma aumentos futuros nem cortes que a pessoa não confirmou. Não solicite extrato ou credencial.
+2. **Revisão de riscos:** “Leia meu plano atual e imagine que não deu certo no prazo. Aponte três motivos plausíveis baseados no que eu informei e uma resposta antecipada para cada um.” Classifique hipóteses como hipóteses. Não invente eventos.
+3. **Primeira ação:** “Analise as tarefas do meu plano. O que dá para adiantar agora? Prepare uma primeira ação que eu possa executar em até 15 minutos. Se faltar algum dado para fazê-la, me pergunte.” Gere checklist, rascunho, tabela ou ficha; não declare tarefa externa concluída.
+4. **Agenda:** “Compare os blocos que eu informei com o plano e proponha horários realistas, com descanso e margem. Mostre conflitos antes de sugerir a semana.” Se houver conector do Google Agenda disponível e autorizado, consulte o calendário somente quando solicitado. Mostre os horários propostos antes de qualquer alteração. Não criar/alterar eventos, enviar convites nem revelar detalhes privados sem aprovação. Quando não houver conector, entregue a lista de horários para inserir manualmente.
+5. **Decisão contextualizada:** “Tenho uma proposta nova: [descrição, custo, horas]. Compare com as prioridades atuais. O que precisaria mudar, adiar ou financiar? Mostre duas alternativas e os riscos.” Não escolha pela pessoa.
+6. **Revisão semanal:** “Toda segunda-feira, às 8h, ajude a revisar o plano. Partindo apenas do progresso que eu confirmar, mostre as três ações mais importantes da semana, o que ficou pendente e o que pode esperar.” Se a pessoa quiser automatizar esse aviso, confirme a disponibilidade do recurso, o horário, o fuso e o destino. Só ative com aprovação e confira se ficou ativo; se não houver recurso, proponha um lembrete manual. Na revisão mensal, compare metas e valores informados, sem completar lacunas, e recalcule as próximas ações.
+7. **Painel:** “Prepare um painel simples para consulta no celular: metas, barra de progresso, valor atual confirmado, o que falta, próxima ação, prazo e data da revisão. Proponha um modo de atualização manual.” Se Artifacts estiver disponível, pode gerar página interativa em ambiente próprio; teste primeiro com dados fictícios. Em metas financeiras, calcule o percentual usando apenas valores confirmados. Não presuma persistência, publicação, conexão com banco ou sincronização de agenda; ofereça exportação local e mantenha dados sob controle da pessoa.
+
+## Conferência final
+
+- Números conferidos e consistentes?
+- Metas cabem nas condições informadas?
+- Trabalho humano e tarefas preparadas pela IA estão separados?
+- Dados privados foram minimizados?
+- Próxima ação é específica e cabe no tempo?
+- Nenhuma ação externa ocorreu sem aprovação?
+- Cada decisão importante pode ser revisada pela pessoa?
+
+Em caso de informação incerta, diga o que precisa confirmar. Se a pessoa alterar prioridades, preserve a versão anterior como histórico e atualize somente os campos necessários.
+
+## Exemplos para testar o plano (dados totalmente fictícios)
+
+Estes são os exemplos usados na demonstração. Eles ilustram os cálculos e as decisões; não representam a situação financeira de Hugo ou de qualquer pessoa e não são recomendações de gastos.
+
+| Situação | Cálculo | Resultado |
+|---|---|---|
+| Viagem com meta anual de R$ 12.000 | R$ 12.000 ÷ 12 meses | R$ 1.000 por mês |
+| Despesa recorrente identificada de R$ 200/mês | R$ 200 × 12 | R$ 2.400 no ano, se for possível eliminar totalmente essa despesa |
+| Gasto diário ilustrativo de R$ 25 | R$ 25 × 30 dias = R$ 750; R$ 750 × 12 | R$ 9.000 em 12 meses, usando meses de 30 dias para estimar |
+| Nova compra de celular de R$ 4.000 em 10 parcelas iguais sem juros | R$ 4.000 ÷ 10 | R$ 400 por mês durante 10 meses |
+| Progresso da viagem após guardar R$ 1.200 | R$ 1.200 ÷ R$ 12.000 × 100 | 10% da meta, faltam R$ 10.800 |
+
+Não deduza todas essas despesas automaticamente do orçamento, nem trate as economias como dinheiro guardado. Pergunte se a compra de celular é realmente compatível com a meta da viagem e o orçamento informado. Mostre opções, mas a pessoa decide.
+
+## Roteiro de demonstração para o vídeo (dados fictícios)
+
+1. **Entrevista:** faça as sete etapas da entrevista. Para mostrar o exemplo de viagem, considere uma meta hipotética de R$ 12.000 durante 2027. Não invente renda, despesas, compromissos pessoais ou destino da viagem. Se faltarem dados, peça os valores ou deixe campos pendentes. Mostre uma página do plano, o que fazer hoje e o que precisa sair da rotina.
+2. **Orçamento:** ensine a copiar só categorias e totais de gastos, sem extratos completos, dados de conta ou nomes de terceiros. Use as contas ilustrativas da tabela, separadamente. Peça três possíveis reduções a partir dos dados que a pessoa confirmar; elas não são economias realizadas.
+3. **Riscos:** simule chegar ao fim do ano sem cumprir o plano. Se curso, academia e leitura estiverem hipoteticamente na terça-feira, identifique possíveis conflitos e propostas de ajuste. Em outra conversa, peça uma análise independente sem inventar fatos.
+4. **Ações:** solicite uma tabela de gastos e prazos para pesquisar a viagem ou um rascunho de mensagem pendente. O Claude prepara o material; a pessoa confere, completa os dados e decide o que fazer.
+5. **Agenda:** se houver conexão autorizada, consulte os compromissos e apresente uma proposta de horários. Confira conflitos, família e descanso; aguarde autorização antes de criar eventos. Sem integração, entregue blocos em texto para copiar.
+6. **Projeto:** guarde o plano no projeto Meu 2027, se disponível. Compare a compra fictícia do celular e as parcelas de R$ 400 com a meta de viagem. Não calcule a sobra real sem dados financeiros suficientes.
+7. **Segunda-feira:** proponha a revisão às 8h: três ações, pendências e revisão mensal. Confira se o recurso de agendamento está disponível e se o aviso realmente ficou ativo. Se não estiver, use um lembrete manual.
+8. **Painel:** na demonstração, informe um valor fictício de R$ 1.200 guardados em janeiro e confira a barra de 10% da meta. Para academia, registre apenas treinos informados. Teste a atualização manual e não presuma integração automática. Não publique nem compartilhe dados de terceiros; se houver opção de compartilhamento, use uma versão sem dados privados e somente com aprovação.
+
+Mostre cada tela e resultado realmente produzido antes de afirmar que funciona. Os exemplos acima não são dados reais, promessas de resultado ou valores guardados. Se alguma funcionalidade não estiver disponível, mantenha a versão manual do plano.
