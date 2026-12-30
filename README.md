@@ -18,4 +18,4 @@ Use as instruções do guia Meu 2027 que anexei. Começa a entrevista do meu 202
 
 O guia inclui sete etapas de entrevista, construção do plano, ações práticas e acompanhamento. Não exige instalação nem acesso às suas contas. Os dados de demonstração são fictícios. Recursos opcionais dependem da sua conta e devem ser confirmados antes de usar.
 
-Compartilhe sua principal meta para 2027 nos comentários do vídeo!
+Compartilhe sua principal meta para 2027 nos comentários do [vídeo no YouTube](https://www.youtube.com/watch?v=JgVekMnCebg)!
